@@ -1,0 +1,106 @@
+header {
+    padding: 15px;
+    background-color: #0F38B0;
+    border-radius: 30px;
+    box-shadow: 7px 7px 8px black;
+}
+
+body {
+    background: linear-gradient(to right, #416bc7, #6340c4);
+
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 40px;
+
+}
+
+nav a:hover {
+    text-decoration: underline;
+
+}
+
+main .conteudo {
+    margin-top: 20px;
+    padding: 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    line-height: 1.5em;
+}
+body p{ 
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+/* conteudo */
+.conteudo h1 {
+    text-align: center;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.conteudo{
+    padding: 15px;
+    border:5px solid #4B00C4;
+    border-radius: 30px;
+    justify-content: space-between;
+    
+}
+/* pesquisas */
+.tecnologias h1{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.tecnologias{
+    padding: 15px;
+    border: 5px solid #4B00C4;
+    margin-top: 20px;
+    border-radius: 30px;
+}
+/* Saiba mais  */
+.saiba-mais{
+    padding: 30px;
+    background-color:#674ad1;
+    margin-top: 30px;
+    border-radius:10px;
+   box-shadow:7px 6px 5px black;
+}
+.saiba-mais h3{
+     background-color:white;
+    padding: 5px;
+    margin:-35px -30px 0px -30px;
+    border-radius: 10px 10px 0px 0px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size:1em;
+    text-align: center;
+}
+.saiba-mais ul{
+    list-style: inside;
+    columns: 2;
+    line-height: 1.5em;
+}
+/* video */
+.video {
+    padding: 15px;
+    border: 5px solid #4B00C4;
+    background-color:#674ad1;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+.video h3{
+    text-align: center;
+}
+#teste{
+    text-align: center;
+
+}
+footer {
+    padding: 4px;
+    margin: 4px;
+    background:transparent;
+}
+
+footer p {
+    margin: 0px;
+    text-align: center;
+    color: white;
+}
